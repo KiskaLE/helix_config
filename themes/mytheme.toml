@@ -1,0 +1,102 @@
+# Vortex Blur — Helix theme
+# Autor: T3 Chat pro Vojtu
+# Styl: tmavý, jemný kontrast, poloprůhledné UI vrstvy
+
+inherits = "base16_default_dark"
+
+[palette]
+bg          = "#0b0f14"        # základní pozadí (velmi tmavé modro-šedé)
+bg_alt      = "#0f141a"
+fg          = "#d6deeb"        # světlý text
+fg_dim      = "#a8b2c1"
+
+# Akcenty
+cyan        = "#7fdbca"
+blue        = "#82aaff"
+purple      = "#c792ea"
+green       = "#a3be8c"
+yellow      = "#ffd580"
+orange      = "#f78c6c"
+red         = "#ff6b6b"
+
+comment     = "#5c6773"
+line        = "#11161d"
+selection   = "#1b2530cc"      # poloprůhledné (cc)
+cursorline  = "#10151bd9"      # zvýraznění řádku (d9)
+status_bg   = "#0f141acc"      # statusline BG s alfou
+popup_bg    = "#0e131acc"      # picker/menu BG s alfou
+border      = "#2a3441aa"      # poloprůhledná hrana
+diff_add    = "#1b4d2acc"
+diff_change = "#2c3e5acc"
+diff_delete = "#4a1f2acc"
+error_bg    = "#3a0f14cc"
+
+# Helix konfig sekce
+"ui.background" = { fg = "fg", bg = "bg" }
+
+"ui.text"       = { fg = "fg" }
+"ui.text.focus" = { fg = "fg" }
+"ui.dim"        = { fg = "fg_dim" }
+"ui.comment"    = { fg = "comment", modifiers = ["italic"] }
+
+# Kurzor a výběr
+"ui.cursor"         = { fg = "bg", bg = "blue" }
+"ui.cursor.primary" = { fg = "bg", bg = "cyan" }
+"ui.cursor.match"   = { fg = "yellow", modifiers = ["bold"] }
+"ui.selection"      = { bg = "selection" }
+"ui.selection.primary" = { bg = "selection" }
+"ui.cursorline"     = { bg = "cursorline" }
+
+# Statusline, tabline
+"ui.statusline"        = { fg = "fg", bg = "status_bg" }
+"ui.statusline.inactive" = { fg = "fg_dim", bg = "status_bg" }
+"ui.statusline.insert" = { fg = "bg", bg = "green", modifiers = ["bold"] }
+"ui.statusline.normal" = { fg = "bg", bg = "blue",  modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "bg", bg = "purple", modifiers = ["bold"] }
+"ui.tab"               = { fg = "fg_dim", bg = "status_bg" }
+"ui.tab.active"        = { fg = "fg", bg = "status_bg", modifiers = ["bold"] }
+"ui.window"            = { fg = "border" }
+"ui.help"              = { fg = "fg", bg = "popup_bg" }
+"ui.menu"              = { fg = "fg", bg = "popup_bg" }
+"ui.menu.selected"     = { fg = "bg", bg = "blue" }
+"ui.popup"             = { fg = "fg", bg = "popup_bg", underline = { color = "border" } }
+"ui.popup.info"        = { fg = "fg", bg = "popup_bg" }
+"ui.virtual.whitespace" = { fg = "border" }
+"ui.virtual.ruler"     = { bg = "line" }
+
+# Diagnostika
+"diagnostic.error"   = { fg = "red" }
+"diagnostic.warning" = { fg = "yellow" }
+"diagnostic.info"    = { fg = "blue" }
+"diagnostic.hint"    = { fg = "cyan" }
+"error"              = { fg = "red", bg = "error_bg" }
+
+# Git diff
+"diff.plus"   = { fg = "green" }
+"diff.minus"  = { fg = "red" }
+"diff.delta"  = { fg = "blue" }
+
+# Syntax
+"keyword"       = { fg = "purple", modifiers = ["bold"] }
+"keyword.control" = { fg = "purple" }
+"operator"      = { fg = "cyan" }
+"punctuation"   = { fg = "fg" }
+"string"        = { fg = "green" }
+"string.special"= { fg = "yellow" }
+"variable"      = { fg = "fg" }
+"variable.builtin" = { fg = "orange", modifiers = ["bold"] }
+"namespace"     = { fg = "blue" }
+"type"          = { fg = "yellow" }
+"type.builtin"  = { fg = "cyan" }
+"constant"      = { fg = "orange" }
+"constant.numeric" = { fg = "orange" }
+"function"      = { fg = "blue" }
+"function.macro"= { fg = "yellow", modifiers = ["bold"] }
+"attribute"     = { fg = "cyan" }
+"comment"       = { fg = "comment", modifiers = ["italic"] }
+"label"         = { fg = "purple" }
+
+# LSP/treesitter highlights
+"special"       = { fg = "cyan" }
+"ui.linenr"     = { fg = "fg_dim" }
+"ui.linenr.selected" = { fg = "fg" }
